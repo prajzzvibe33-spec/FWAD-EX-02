@@ -1,9 +1,9 @@
 EX-02  ORM Web Application
-AIM
+## AIM:
 
 To develop a Django Application to store and retrieve data from a Course Registration Database using ORM.
 
-DESIGN STEPS
+## DESIGN STEPS:
 
 STEP 1:
 Clone the problem from GitHub
@@ -29,10 +29,62 @@ Apply the migration files of the created app to the database
 STEP 8:
 Execute Django admin using localhost and create details for 10 entries
 
-PROGRAM:
+## PROGRAM:
+```html
 
-OUTPUT:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Registration</title>
+</head>
+<body>
 
-RESULT
+    <h1>Course Registration System</h1>
+
+    <h2>Register a Student</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Register</button>
+    </form>
+
+    <hr>
+
+    <h2>Registered Students</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Course</th>
+            <th>Course Code</th>
+            <th>Date</th>
+            <th>Status</th>
+        </tr>
+
+        {% for student in registrations %}
+        <tr>
+            <td>{{ student.id }}</td>
+            <td>{{ student.student_name }}</td>
+            <td>{{ student.email }}</td>
+            <td>{{ student.course_name }}</td>
+            <td>{{ student.course_code }}</td>
+            <td>{{ student.registration_date }}</td>
+            <td>{{ student.status }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</body>
+</html>
+```
+## OUTPUT:
+
+![Uploading Django Course Registration Dashboard.png…]()
+
+## RESULT:
 
 Thus, the program for creating a Course Registration Database  using ORM has been executed successfully.
