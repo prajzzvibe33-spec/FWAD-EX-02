@@ -83,7 +83,7 @@ Execute Django admin using localhost and create details for 10 entries
 ```
 ## OUTPUT:
 
-![Uploading Django Course Registration Dashboard.png…]()
+<img width="1672" height="941" alt="Django Course Registration Dashboard" src="https://github.com/user-attachments/assets/bb08546f-f88a-4d02-8748-e2e3f3d53805" />
 
 ## RESULT:
 
